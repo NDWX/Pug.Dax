@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/Pug.Dax.Data.Common/Pug.Dax.Data.Common.csproj" />
+  <Project Path="src/Pug.Dax.Models/Pug.Dax.Models.csproj" />
+  <Project Path="src/Pug.Dax/Pug.Dax.csproj" />
+</Solution>
